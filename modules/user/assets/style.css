@@ -111,6 +111,44 @@ window#waybar {
   color: #838ba7;
 }
 
+/* Bluetooth */
+#bluetooth {
+  padding: 0px 10px;
+  color: #c6d0f5;
+}
+
+#bluetooth.disabled,
+#bluetooth.off {
+  color: #838ba7;
+}
+
+/* When device icons are shown, they and the Bluetooth icon form a darker
+ * pill. Hidden device modules don't count for :last-child, so the icon is
+ * only "not last" while a device follows it, and the pill closes on
+ * whichever device is visible last. */
+#bt > widget:not(:last-child) > #bluetooth,
+#custom-bt-headset,
+#custom-bt-mouse {
+  background: #232634;
+}
+
+#bt > widget:not(:last-child) > #bluetooth {
+  padding: 0px 6px 0px 10px;
+  border-radius: 999px 0px 0px 999px;
+}
+
+#custom-bt-headset,
+#custom-bt-mouse {
+  padding: 0px 6px;
+  color: #c6d0f5;
+}
+
+#bt > widget:last-child > #custom-bt-headset,
+#bt > widget:last-child > #custom-bt-mouse {
+  padding-right: 10px;
+  border-radius: 0px 999px 999px 0px;
+}
+
 /* PulseAudio */
 #pulseaudio {
   padding: 0px 10px;

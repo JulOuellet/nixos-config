@@ -2,7 +2,44 @@
   config,
   pkgs,
   ...
-}: {
+}: let
+  # Usage: waybar-bt-device <glyph> <icon-regex>
+  # Shows <glyph> while a connected device's BlueZ icon matches <icon-regex>,
+  # with each matching device's name and battery level in the tooltip.
+  bt-device = pkgs.writeShellApplication {
+    name = "waybar-bt-device";
+    runtimeInputs = with pkgs; [bluez gawk gnused jq];
+    text = ''
+      glyph="$1"
+      pattern="$2"
+      lines=()
+
+      while read -r _ mac _; do
+        info=$(bluetoothctl info "$mac")
+        icon=$(awk '/^\s*Icon:/ {print $2}' <<<"$info")
+        [[ "$icon" =~ $pattern ]] || continue
+
+        name=$(sed -n 's/^\s*Name: //p' <<<"$info")
+        battery=$(sed -n 's/^\s*Battery Percentage: .*(\([0-9]*\))/\1%/p' <<<"$info")
+        lines+=("$name: ''${battery:-battery unknown}")
+      done < <(bluetoothctl devices Connected | grep '^Device')
+
+      if [[ ''${#lines[@]} -eq 0 ]]; then
+        echo '{"text": ""}'
+      else
+        tooltip=$(printf '%s\n' "''${lines[@]}")
+        jq -cn --arg text "$glyph" --arg tooltip "''${tooltip%$'\n'}" '{$text, $tooltip}'
+      fi
+    '';
+  };
+
+  mkBtDevice = glyph: pattern: {
+    exec = "${bt-device}/bin/waybar-bt-device '${glyph}' '${pattern}'";
+    return-type = "json";
+    interval = 5;
+    on-click = "blueman-manager";
+  };
+in {
   programs.waybar = {
     enable = true;
 
@@ -17,6 +54,7 @@
         modules-right = [
           "hyprland/language"
           "network"
+          "group/bt"
           "pulseaudio"
           "pulseaudio/slider"
           "battery"
@@ -59,6 +97,26 @@
           format = "{:%A %H:%M:%S}";
           tooltip-format = "{:%A, %B %d, %Y}";
         };
+
+        bluetooth = {
+          format = "󰂯";
+          format-disabled = "󰂲";
+          format-connected = "󰂱";
+          tooltip-format-connected = "{device_enumerate}";
+          on-click = "blueman-manager";
+        };
+
+        "group/bt" = {
+          orientation = "horizontal";
+          modules = [
+            "bluetooth"
+            "custom/bt-headset"
+            "custom/bt-mouse"
+          ];
+        };
+
+        "custom/bt-headset" = mkBtDevice "󰋋" "^audio-head";
+        "custom/bt-mouse" = mkBtDevice "󰍽" "^input-mouse";
 
         "hyprland/language" = {
           format = "⌨ {}";
