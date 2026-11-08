@@ -93,8 +93,8 @@ in {
         };
 
         clock = {
-          interval = 1;
-          format = "{:%A %H:%M:%S}";
+          interval = 60;
+          format = "{:%a %H:%M}";
           tooltip-format = "{:%A, %B %d, %Y}";
         };
 
@@ -119,7 +119,7 @@ in {
         "custom/bt-mouse" = mkBtDevice "󰍽" "^input-mouse";
 
         "hyprland/language" = {
-          format = "⌨ {}";
+          format = "{}";
           format-en = "en";
           format-fr = "fr";
           tooltip-format = "Keyboard: {}";
@@ -128,7 +128,7 @@ in {
         network = {
           interval = 3;
 
-          format-wifi = "{icon} {signalStrength}%";
+          format-wifi = "{icon}";
           format-ethernet = "󰈀";
           format-disconnected = "󰤮";
 

@@ -3,7 +3,7 @@
   font-family:
     JetBrains Mono Nerd Font,
     monospace;
-  font-size: 14px;
+  font-size: 13px;
   border-radius: 0px;
 }
 
@@ -34,23 +34,23 @@ window#waybar {
 }
 
 .modules-left {
-  background: rgba(48, 52, 70, 0.95);
+  background: rgba(48, 52, 70, 0.85);
   border-radius: 8px;
-  padding: 4px 12px;
+  padding: 2px 8px;
   margin: 5px 0px 0px 10px;
 }
 
 .modules-center {
-  background: rgba(48, 52, 70, 0.95);
+  background: rgba(48, 52, 70, 0.85);
   border-radius: 8px;
-  padding: 4px 12px;
+  padding: 2px 8px;
   margin: 5px 0px 0px 0px;
 }
 
 .modules-right {
-  background: rgba(48, 52, 70, 0.95);
+  background: rgba(48, 52, 70, 0.85);
   border-radius: 8px;
-  padding: 4px 12px;
+  padding: 2px 8px;
   margin: 5px 10px 0px 0px;
 }
 
@@ -87,19 +87,19 @@ window#waybar {
 
 /* Clock */
 #clock {
-  padding: 0px 10px;
+  padding: 0px 6px;
   color: #c6d0f5;
 }
 
 /* Language */
 #language {
-  padding: 0px 10px;
+  padding: 0px 6px;
   color: #c6d0f5;
 }
 
 /* Network */
 #network {
-  padding: 0px 10px;
+  padding: 0px 6px;
   color: #c6d0f5;
 }
 
@@ -113,7 +113,7 @@ window#waybar {
 
 /* Bluetooth */
 #bluetooth {
-  padding: 0px 10px;
+  padding: 0px 6px;
   color: #c6d0f5;
 }
 
@@ -133,25 +133,25 @@ window#waybar {
 }
 
 #bt > widget:not(:last-child) > #bluetooth {
-  padding: 0px 6px 0px 10px;
+  padding: 0px 4px 0px 8px;
   border-radius: 999px 0px 0px 999px;
 }
 
 #custom-bt-headset,
 #custom-bt-mouse {
-  padding: 0px 6px;
+  padding: 0px 4px;
   color: #c6d0f5;
 }
 
 #bt > widget:last-child > #custom-bt-headset,
 #bt > widget:last-child > #custom-bt-mouse {
-  padding-right: 10px;
+  padding-right: 8px;
   border-radius: 0px 999px 999px 0px;
 }
 
 /* PulseAudio */
 #pulseaudio {
-  padding: 0px 10px;
+  padding: 0px 6px;
   color: #c6d0f5;
 }
 
@@ -160,7 +160,7 @@ window#waybar {
 }
 
 #pulseaudio-slider {
-  padding: 0px 10px;
+  padding: 0px 6px;
 }
 
 #pulseaudio-slider slider {
@@ -175,7 +175,7 @@ window#waybar {
 
 #pulseaudio-slider trough {
   min-height: 8px;
-  min-width: 80px;
+  min-width: 50px;
   padding: 0px;
   border-radius: 4px;
   background-color: #414559;
@@ -191,7 +191,7 @@ window#waybar {
 
 /* Battery */
 #battery {
-  padding: 0px 10px;
+  padding: 0px 6px;
   color: #c6d0f5;
 }
 
@@ -210,19 +210,19 @@ window#waybar {
 
 /* CPU */
 #cpu {
-  padding: 0px 10px;
+  padding: 0px 6px;
   color: #c6d0f5;
 }
 
 /* Memory */
 #memory {
-  padding: 0px 10px;
+  padding: 0px 6px;
   color: #c6d0f5;
 }
 
 /* Tray */
 #tray {
-  padding: 0px 10px;
+  padding: 0px 6px;
 }
 
 #tray > .passive {
@@ -237,6 +237,6 @@ window#waybar {
 #custom-notification,
 #custom-power,
 #custom-weather {
-  padding: 0px 10px;
+  padding: 0px 6px;
   color: #c6d0f5;
 }
