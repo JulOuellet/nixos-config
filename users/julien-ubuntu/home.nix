@@ -76,5 +76,6 @@
     ../../modules/user/btop.nix
     ../../modules/user/zk.nix
     ../../modules/user/terminal/kitty.nix
+    ../../modules/user/direnv.nix
   ];
 }
