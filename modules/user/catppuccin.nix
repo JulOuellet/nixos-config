@@ -10,6 +10,7 @@
 
   catppuccin = {
     enable = true;
+    autoEnable = true;
     flavor = "frappe";
 
     nvim.enable = false;

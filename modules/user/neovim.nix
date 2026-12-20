@@ -9,6 +9,8 @@
 in {
   programs.neovim = {
     enable = true;
+    withRuby = true;
+    withPython3 = true;
     defaultEditor = true;
     extraPackages = nvim-config.packages.${system}.deps;
   };
