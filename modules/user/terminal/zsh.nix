@@ -3,7 +3,7 @@
   pkgs,
   ...
 }: {
-  imports = [./starship.nix];
+  imports = [./oh-my-posh.nix];
 
   programs.zsh = {
     enable = true;

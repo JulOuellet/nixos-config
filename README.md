@@ -25,7 +25,7 @@ The flake uses NixOS 26.05 and Home Manager 26.05, with dependencies pinned in `
 ├── modules/
 │   ├── system/          # Shared NixOS modules
 │   └── user/            # Shared Home Manager modules and desktop assets
-│       └── terminal/    # Kitty, Zsh, Starship and Fastfetch
+│       └── terminal/    # Kitty, Zsh, Oh My Posh and Fastfetch
 └── users/
     ├── julien/          # Personal Home Manager configuration
     └── julien-ubuntu/   # Ubuntu Home Manager configuration
@@ -130,6 +130,6 @@ Log out and back in to use the new login shell.
 
 ## Shared development environment
 
-Both Home Manager profiles configure Zsh, Starship, Kitty, Git, GitHub CLI, Neovim, direnv, btop, and zk. Both also install Claude Code and Herdr. The personal profile additionally installs Codex and pi-coding-agent, while the Ubuntu profile includes Pulumi and mise shell integration.
+Both Home Manager profiles configure Zsh, Oh My Posh, Kitty, Git, GitHub CLI, Neovim, direnv, btop, and zk. Both also install Claude Code and Herdr. The personal profile additionally installs Codex and pi-coding-agent, while the Ubuntu profile includes Pulumi and mise shell integration.
 
 Neovim uses the [nvim-config](https://github.com/JulOuellet/nvim-config) flake for its configuration and dependencies. If `~/.nvim/nvim-config` exists, Home Manager links to that local checkout so changes can be developed without rebuilding the configuration.
