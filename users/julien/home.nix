@@ -4,6 +4,7 @@
   claude-code,
   system,
   herdr,
+  llm-agents,
   ...
 }: {
   home.username = "julien";
@@ -34,6 +35,7 @@
     pi-coding-agent
     claude-code.packages.${system}.default
     herdr.packages.${system}.default
+    llm-agents.packages.${system}.codex
   ];
 
   home.file = {

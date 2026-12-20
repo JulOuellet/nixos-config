@@ -21,6 +21,7 @@
     catppuccin.url = "github:catppuccin/nix";
     claude-code.url = "github:sadjow/claude-code-nix";
     herdr.url = "github:herdrdev/herdr/v0.8.0";
+    llm-agents.url = "github:numtide/llm-agents.nix";
     nixgl.url = "github:nix-community/nixGL";
   };
 
@@ -35,6 +36,7 @@
     catppuccin,
     claude-code,
     herdr,
+    llm-agents,
     nixgl,
     ...
   }: let
@@ -72,6 +74,7 @@
             catppuccin
             claude-code
             herdr
+            llm-agents
             ;
         };
 
