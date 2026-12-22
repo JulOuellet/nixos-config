@@ -1,7 +1,6 @@
 {
   config,
   pkgs,
-  claude-code,
   system,
   herdr,
   llm-agents,
@@ -33,7 +32,6 @@
     dbeaver-bin
     firefox
     pi-coding-agent
-    claude-code.packages.${system}.default
     herdr.packages.${system}.default
     llm-agents.packages.${system}.codex
   ];
@@ -52,6 +50,7 @@
   imports = [
     ../../modules/user/git.nix
     ../../modules/user/gh.nix
+    ../../modules/user/claude-code.nix
     ../../modules/user/hyprland.nix
     ../../modules/user/neovim.nix
     ../../modules/user/direnv.nix

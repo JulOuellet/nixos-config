@@ -2,7 +2,6 @@
   config,
   pkgs,
   nixgl,
-  claude-code,
   herdr,
   system,
   ...
@@ -35,7 +34,6 @@
   home.packages = with pkgs; [
     nerd-fonts.jetbrains-mono
     pulumi
-    claude-code.packages.${system}.default
     herdr.packages.${system}.default
     tree
   ];
@@ -71,6 +69,7 @@
   imports = [
     ../../modules/user/git.nix
     ../../modules/user/gh.nix
+    ../../modules/user/claude-code.nix
     ../../modules/user/terminal/zsh.nix
     ../../modules/user/neovim.nix
     ../../modules/user/btop.nix
