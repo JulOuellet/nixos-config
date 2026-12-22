@@ -50,7 +50,7 @@
 
   programs.zsh = {
     enable = true;
-    initExtra = ''
+    initContent = ''
       eval "$(${pkgs.mise}/bin/mise activate zsh)"
 
       # SDKMAN! initialization

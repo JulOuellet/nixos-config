@@ -2,7 +2,7 @@
 
 My personal NixOS and Home Manager configurations for my ThinkPad T480, Raspberry Pi 4 homelab, and Ubuntu work machine.
 
-The flake uses NixOS 26.05 and Home Manager 26.05, with dependencies pinned in `flake.lock`.
+The flake targets NixOS 26.11 and Home Manager 26.11, with dependencies pinned in `flake.lock`.
 
 ## Configurations
 
@@ -108,7 +108,7 @@ cd ~/.dotfiles
 For the initial activation, use the matching Home Manager release.
 
 ```bash
-nix run github:nix-community/home-manager/release-26.05 -- switch --flake .#julien-ubuntu
+nix run github:nix-community/home-manager/release-26.11 -- switch --flake .#julien-ubuntu
 ```
 
 Subsequent updates use the installed Home Manager command.
