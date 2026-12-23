@@ -8,6 +8,8 @@
 
     package = config.lib.nixGL.wrappers.mesa pkgs.kitty;
 
+    font.name = "JetBrainsMono Nerd Font";
+
     settings = {
       window_padding_width = 5;
       remember_window_size = false;
