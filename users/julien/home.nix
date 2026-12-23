@@ -2,7 +2,6 @@
   config,
   pkgs,
   system,
-  herdr,
   llm-agents,
   ...
 }: {
@@ -32,7 +31,6 @@
     dbeaver-bin
     firefox
     pi-coding-agent
-    herdr.packages.${system}.default
     llm-agents.packages.${system}.codex
   ];
 
@@ -51,6 +49,7 @@
     ../../modules/user/git.nix
     ../../modules/user/gh.nix
     ../../modules/user/claude-code.nix
+    ../../modules/user/herdr.nix
     ../../modules/user/hyprland.nix
     ../../modules/user/neovim.nix
     ../../modules/user/direnv.nix

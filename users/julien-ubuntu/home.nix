@@ -2,7 +2,6 @@
   config,
   pkgs,
   nixgl,
-  herdr,
   system,
   ...
 }: {
@@ -34,7 +33,6 @@
   home.packages = with pkgs; [
     nerd-fonts.jetbrains-mono
     pulumi
-    herdr.packages.${system}.default
     tree
   ];
 
@@ -70,6 +68,7 @@
     ../../modules/user/git.nix
     ../../modules/user/gh.nix
     ../../modules/user/claude-code.nix
+    ../../modules/user/herdr.nix
     ../../modules/user/terminal/zsh.nix
     ../../modules/user/neovim.nix
     ../../modules/user/btop.nix

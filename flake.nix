@@ -20,7 +20,6 @@
     nvim-config.url = "github:JulOuellet/nvim-config";
     catppuccin.url = "github:catppuccin/nix";
     claude-code.url = "github:sadjow/claude-code-nix";
-    herdr.url = "github:herdrdev/herdr/v0.8.0";
     llm-agents.url = "github:numtide/llm-agents.nix";
     nixgl.url = "github:nix-community/nixGL";
   };
@@ -35,7 +34,6 @@
     nvim-config,
     catppuccin,
     claude-code,
-    herdr,
     llm-agents,
     nixgl,
     ...
@@ -73,7 +71,6 @@
             nvim-config
             catppuccin
             claude-code
-            herdr
             llm-agents
             ;
         };
@@ -92,7 +89,6 @@
             nvim-config
             nixgl
             claude-code
-            herdr
             ;
         };
 
