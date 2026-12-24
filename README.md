@@ -48,7 +48,7 @@ sudo nixos-rebuild switch --flake .#nixos-thinkpad
 home-manager switch --flake .#julien
 ```
 
-The desktop uses Hyprland, Waybar, Walker, Hyprlock, Hyprpaper, Mako, and the Catppuccin Frappé theme. Zen Browser is configured with Bitwarden, uBlock Origin, and pinned essentials for YouTube, GitHub, ChatGPT, and Claude.
+The desktop uses Hyprland, Waybar, Walker, Hyprlock, Hyprpaper, SwayNotificationCenter, and the Catppuccin Frappé theme. Zen Browser is configured with Bitwarden, uBlock Origin, and pinned essentials for YouTube, GitHub, ChatGPT, and Claude.
 
 Close Zen Browser before applying Home Manager changes to its pins or other profile settings.
 

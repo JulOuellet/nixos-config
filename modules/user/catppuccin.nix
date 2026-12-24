@@ -13,7 +13,8 @@
     autoEnable = true;
     flavor = "frappe";
 
-    nvim.enable = false;
     hyprland.enable = false;
+    nvim.enable = false;
+    swaync.enable = false;
   };
 }
