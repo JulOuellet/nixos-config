@@ -46,7 +46,15 @@ in {
     package = walkerPackage;
     runAsService = true;
 
-    config.theme = "frappe";
+    config = {
+      theme = "frappe";
+      hide_action_hints = true;
+      hide_quick_activation = true;
+      placeholders.default = {
+        input = "";
+        list = "";
+      };
+    };
 
     themes.frappe.layouts.item_desktopapplications = ''
       <?xml version="1.0" encoding="UTF-8"?>
@@ -80,12 +88,6 @@ in {
                   <property name="xalign">0</property>
                 </object>
               </child>
-            </object>
-          </child>
-          <child>
-            <object class="GtkLabel" id="QuickActivation">
-              <style><class name="item-quick-activation"/></style>
-              <property name="valign">center</property>
             </object>
           </child>
         </object>
@@ -140,15 +142,9 @@ in {
         -gtk-icon-palette: success #f4b8e4, warning #f4b8e4, error #f4b8e4;
       }
 
-      .item-subtext, .placeholder, .input placeholder, .keybind-bind {
+      .item-subtext {
         color: #a5adce;
         font-size: 12px;
-      }
-
-      .item-quick-activation, .keybind-label {
-        background: #292c3c;
-        border-radius: 4px;
-        padding: 4px 6px;
       }
 
       .normal-icons { -gtk-icon-size: 16px; }
@@ -157,8 +153,6 @@ in {
       .calc .item-text { font-size: 24px; }
       .preview .large-icons { -gtk-icon-size: 64px; }
 
-      .keybinds { padding-top: 8px; }
-      .keybind-button:hover { opacity: 0.75; }
       .todo.done .item-text-box, .bluetooth.disconnected { opacity: 0.5; }
       .todo.active { font-weight: bold; }
       .error { background: @error_bg_color; color: @error_fg_color; padding: 10px; }
