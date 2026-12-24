@@ -27,8 +27,6 @@
   nixpkgs.config.allowUnfree = true;
   home.packages = with pkgs; [
     tree
-    postman
-    dbeaver-bin
     firefox
     pi-coding-agent
   ];
