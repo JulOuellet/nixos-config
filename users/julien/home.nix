@@ -2,7 +2,6 @@
   config,
   pkgs,
   system,
-  llm-agents,
   ...
 }: {
   home.username = "julien";
@@ -31,7 +30,6 @@
     dbeaver-bin
     firefox
     pi-coding-agent
-    llm-agents.packages.${system}.codex
   ];
 
   home.file = {
@@ -49,6 +47,7 @@
     ../../modules/user/git.nix
     ../../modules/user/gh.nix
     ../../modules/user/claude-code.nix
+    ../../modules/user/codex.nix
     ../../modules/user/herdr.nix
     ../../modules/user/hyprland.nix
     ../../modules/user/neovim.nix

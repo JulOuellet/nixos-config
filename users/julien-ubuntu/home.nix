@@ -68,6 +68,7 @@
     ../../modules/user/git.nix
     ../../modules/user/gh.nix
     ../../modules/user/claude-code.nix
+    ../../modules/user/codex.nix
     ../../modules/user/herdr.nix
     ../../modules/user/terminal/zsh.nix
     ../../modules/user/neovim.nix

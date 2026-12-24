@@ -19,7 +19,6 @@
 
     nvim-config.url = "github:JulOuellet/nvim-config";
     catppuccin.url = "github:catppuccin/nix";
-    claude-code.url = "github:sadjow/claude-code-nix";
     llm-agents.url = "github:numtide/llm-agents.nix";
     nixgl.url = "github:nix-community/nixGL";
   };
@@ -33,7 +32,6 @@
     firefox-addons,
     nvim-config,
     catppuccin,
-    claude-code,
     llm-agents,
     nixgl,
     ...
@@ -70,7 +68,6 @@
             firefox-addons
             nvim-config
             catppuccin
-            claude-code
             llm-agents
             ;
         };
@@ -88,7 +85,7 @@
             system
             nvim-config
             nixgl
-            claude-code
+            llm-agents
             ;
         };
 
