@@ -1,5 +1,5 @@
 {pkgs, ...}: let
-  img = toString ./assets/marine-tunnel.jpg;
+  img = ./assets/marine-tunnel.jpg;
 in {
   xdg.configFile."hypr/hyprpaper.conf".text = ''
     ipc = on
